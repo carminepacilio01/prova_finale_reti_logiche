@@ -1,0 +1,28 @@
+# Vivado generated files
+*.jou
+*.log
+*.pb
+*.wdb
+*.str
+*.vdi
+*.dcp
+*.rpt
+*.xml
+*.wdf
+*.wpc
+fsm_encoding.os
+
+# Vivado run directories (synthesis, implementation, simulation outputs)
+prova_finale_reti_logiche.runs/
+prova_finale_reti_logiche.cache/
+prova_finale_reti_logiche.sim/
+prova_finale_reti_logiche.hw/
+prova_finale_reti_logiche.ip_user_files/
+
+# Xilinx temp files
+.Xil/
+-force/
+
+# OS files
+.DS_Store
+Thumbs.db
